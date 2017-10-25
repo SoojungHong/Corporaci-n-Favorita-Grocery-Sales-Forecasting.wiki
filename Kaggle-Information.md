@@ -1,0 +1,1 @@
+1. Competition : https://www.kaggle.com/c/favorita-grocery-sales-forecasting
